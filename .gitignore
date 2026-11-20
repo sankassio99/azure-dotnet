@@ -420,3 +420,4 @@ is-signing-key-*
 /VollMed.WebAPI/vollmed.db-wal
 /VollMed.Web/appsettings.Development.json
 /VollMed.WebAPI/appsettings.Development.json
+/.idea/.idea.VollMedAzure/.idea
