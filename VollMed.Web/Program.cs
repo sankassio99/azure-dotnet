@@ -54,6 +54,11 @@ else
     app.UseStatusCodePagesWithReExecute("/erro/{0}");
 }
 
+app.UseCookiePolicy(new CookiePolicyOptions()
+{
+    MinimumSameSitePolicy = SameSiteMode.None
+});
+
 app.UseStaticFiles();
 
 app.UseRouting();
