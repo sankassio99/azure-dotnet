@@ -1,11 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.12.35514.174
+# Visual Studio Version 18
+VisualStudioVersion = 18.10.12217.157 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VollMed.WebAPI", "VollMed.WebAPI\VollMed.WebAPI.csproj", "{78195AC5-3749-47CD-AAB4-38E2E5A93D30}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VollMed.Web", "VollMed.Web\VollMed.Web.csproj", "{5E3CB20D-E2DA-4C1E-B30F-6C78A7C78F44}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VollMed.FunctionApp", "VollMed.FunctionApp\VollMed.FunctionApp.csproj", "{881127D2-5C6E-4429-BA97-F3D4A7FD511E}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,8 +23,15 @@ Global
 		{5E3CB20D-E2DA-4C1E-B30F-6C78A7C78F44}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5E3CB20D-E2DA-4C1E-B30F-6C78A7C78F44}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5E3CB20D-E2DA-4C1E-B30F-6C78A7C78F44}.Release|Any CPU.Build.0 = Release|Any CPU
+		{881127D2-5C6E-4429-BA97-F3D4A7FD511E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{881127D2-5C6E-4429-BA97-F3D4A7FD511E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{881127D2-5C6E-4429-BA97-F3D4A7FD511E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{881127D2-5C6E-4429-BA97-F3D4A7FD511E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9F531B6A-BA9E-4FFC-8424-03C89C557854}
 	EndGlobalSection
 EndGlobal
