@@ -13,12 +13,17 @@ namespace VollMed.Web.Controllers
     {
         private readonly IConsultaService _consultaservice;
         private readonly IMedicoService _medicoService;
+        private readonly ILogger<ConsultaController> _logger;
      
 
-        public ConsultaController(IConsultaService consultaService, IMedicoService medicoService)
+        public ConsultaController(
+            IConsultaService consultaService,
+            IMedicoService medicoService,
+            ILogger<ConsultaController> logger)
         {
             _consultaservice = consultaService;
             _medicoService = medicoService;            
+            _logger = logger;
         }
 
         [HttpGet("listar")]
@@ -47,14 +52,49 @@ namespace VollMed.Web.Controllers
         [HttpPost("Salvar")]
         public async Task<IActionResult> SalvarAsync([FromBody] ConsultaDto dados)
         {
+            _logger.LogInformation(
+                "Starting consultation save. HttpMethod: {HttpMethod}, Path: {Path}, " +
+                "ConsultaId: {ConsultaId}, MedicoId: {MedicoId}, Paciente: {Paciente}, " +
+                "Data: {Data}, Especialidade: {Especialidade}, MethodOverride: {MethodOverride}",
+                Request.Method,
+                Request.Path,
+                dados.Id,
+                dados.IdMedico,
+                dados.Paciente,
+                dados.Data,
+                dados.Especialidade,
+                dados._method);
+
             try
             {
                 await _consultaservice.CadastrarAsync(dados);
+
+                _logger.LogInformation(
+                    "Consultation saved successfully. HttpMethod: {HttpMethod}, Path: {Path}",
+                    Request.Method,
+                    Request.Path);
+
                 return Ok(dados);
             }
             catch (RegraDeNegocioException ex)
             {
+                _logger.LogWarning(
+                    ex,
+                    "Business rule prevented consultation save. HttpMethod: {HttpMethod}, Path: {Path}",
+                    Request.Method,
+                    Request.Path);
+
                 return StatusCode(500, $"Erro: {ex.Message}");
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(
+                    ex,
+                    "Unexpected error while saving consultation. HttpMethod: {HttpMethod}, Path: {Path}",
+                    Request.Method,
+                    Request.Path);
+
+                throw;
             }
         }
 

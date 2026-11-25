@@ -1,3 +1,4 @@
+using Azure.Monitor.OpenTelemetry.AspNetCore;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Identity.Web;
@@ -34,6 +35,13 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
         builder.Configuration.Bind("AzureAd", options);
     });
 builder.Services.AddAuthorization();
+
+// Azure Monitor OpenTelemetry provides the Application Insights telemetry pipeline.
+builder.Services.AddOpenTelemetry()
+    .UseAzureMonitor(o =>
+    {
+        o.ConnectionString = builder.Configuration["ApplicationInsights:ConnectionString"];
+    });
 
 var app = builder.Build();
 
