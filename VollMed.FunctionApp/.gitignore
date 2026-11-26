@@ -4,6 +4,11 @@
 # Azure Functions localsettings file
 local.settings.json
 
+# Local development configuration may contain credentials
+**/appsettings.Development.json
+**/appsettings.development.json
+**/secrets.json
+
 # User-specific files
 *.suo
 *.user
