@@ -7,3 +7,5 @@
 /.vs/VollMedAzure/config
 /.vs/VollMedAzure/FileContentIndex
 /.vs/VollMedAzure/v18
+/VollMed.WebAPI/bin/Debug/net9.0
+/VollMed.WebAPI/obj
