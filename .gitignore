@@ -9,3 +9,4 @@
 /.vs/VollMedAzure/v18
 /VollMed.WebAPI/bin/Debug/net9.0
 /VollMed.WebAPI/obj
+/VollMed.Web/bin/Debug/net9.0
