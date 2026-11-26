@@ -1,3 +1,9 @@
 **/appsettings.Development.json
 **/appsettings.development.json
 **/secrets.json
+/VollMed.WebAPI/obj/Debug/net9.0
+/VollMed.Web/obj
+/VollMed.FunctionApp/local.settings.json
+/.vs/VollMedAzure/config
+/.vs/VollMedAzure/FileContentIndex
+/.vs/VollMedAzure/v18
