@@ -10,3 +10,14 @@
 /VollMed.WebAPI/bin/Debug/net9.0
 /VollMed.WebAPI/obj
 /VollMed.Web/bin/Debug/net9.0
+/.vs
+terraform/.terraform/*
+terraform/terraform.tfstate.backup
+/.vs
+terraform/.terraform.lock.hcl
+VollMed.FunctionApp/Properties/serviceDependencies.json
+VollMed.FunctionApp/Properties/ServiceDependencies/VollMedFunctionApp20261201102701 - One Deploy/storage1.arm.json
+VollMed.FunctionApp/Properties/ServiceDependencies/VollMedFunctionApp20261201102701 - One Deploy/appInsights1.arm.json
+VollMed.FunctionApp/Properties/serviceDependencies.VollMedFunctionApp20261201102701 - One Deploy.json
+VollMed.FunctionApp/Properties/serviceDependencies.json
+terraform/terraform.tfstate
